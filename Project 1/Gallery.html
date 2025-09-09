@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="Gallery.css">
+
+</head>
+<body>
+  <header>
+    <h1>Responsive Image Gallery</h1>
+  </header>
+
+  <!-- Filters -->
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animals')">Animals</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <img src="Nature 1.jpg" data-category="nature" alt="Nature">
+    <img src="Nature 2.jpg" data-category="nature" alt="Nature">
+    <img src="animal.jpg" data-category="animals" alt="Animals">
+    <img src="animal 2.jpg" data-category="animals" alt="Animals">
+    <img src="city1.jpg" data-category="city" alt="City">
+    <img src="city 2.jpg" data-category="city" alt="City">
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <span class="prev" onclick="changeImage(-1)">&#10094;</span>
+    <img id="lightbox-img" src="">
+    <span class="next" onclick="changeImage(1)">&#10095;</span>
+  </div>
+
+ <script src="Gallery.js"></script>
+</body>
+</html>
